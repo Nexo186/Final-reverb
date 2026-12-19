@@ -20,10 +20,10 @@
 #include <QVBoxLayout>
 #include <QWidget>
 
-class SonoraPlayer final : public QMainWindow {
+class FinalReverbPlayer final : public QMainWindow {
 public:
-    SonoraPlayer() {
-        setWindowTitle("SONORA  /  PERSONAL AUDIO");
+    FinalReverbPlayer() {
+        setWindowTitle("FINAL REVERB  /  PERSONAL AUDIO");
         setMinimumSize(720, 660);
         resize(820, 760);
         setAcceptDrops(true);
@@ -76,7 +76,7 @@ public:
         layout->setSpacing(15);
 
         auto *masthead = new QHBoxLayout;
-        auto *brand = new QLabel("SONORA");
+        auto *brand = new QLabel("FINAL REVERB");
         brand->setObjectName("brand");
         auto *edition = new QLabel("STEREO  /  MODEL 01");
         edition->setObjectName("edition");
@@ -390,7 +390,7 @@ private:
 
 int main(int argc, char *argv[]) {
     QApplication app(argc, argv);
-    SonoraPlayer player;
+    FinalReverbPlayer player;
     player.show();
     return app.exec();
 }
