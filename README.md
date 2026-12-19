@@ -1,9 +1,9 @@
 # Final Reverb
 
-Final Reverb is the source repository for **Sonora**, a lightweight desktop
-audio player with a classic hi-fi component interface.
+**Final Reverb** is a lightweight desktop audio player with a classic hi-fi
+component interface.
 
-Built with C++17 and Qt 6, Sonora plays local audio files and keeps playback
+Built with C++17 and Qt 6, Final Reverb plays local audio files and keeps playback
 simple: add tracks, arrange the queue, and use the familiar transport controls.
 
 ## Features
@@ -34,7 +34,7 @@ picker.
 ```sh
 cmake -S . -B build
 cmake --build build
-./build/sonora
+./build/final-reverb
 ```
 
 On Linux, install the Qt development packages and multimedia plugins provided
